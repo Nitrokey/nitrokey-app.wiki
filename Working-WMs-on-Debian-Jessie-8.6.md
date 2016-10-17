@@ -6,7 +6,7 @@ Following is the list of WMs on Debian Jessie 8.6 where tray icon was shown, tes
 - Mate (white icon on bright background)
 
 Not working:
-- XFCE 
+- XFCE (since it needs to be run as root)
 - Gnome 3
 - Classic Gnome
 
