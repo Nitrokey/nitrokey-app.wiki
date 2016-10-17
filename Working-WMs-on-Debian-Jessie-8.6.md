@@ -16,4 +16,11 @@ Not run at all:
 
 System was up to date. Test date 2016-10-17.
 Used 0.5.1 version of the App. Package downloaded from main site: 
-https://www.nitrokey.com/files/app/nitrokey-app_0.5.1_Debian-8-Jessie_amd64.deb
+`https://www.nitrokey.com/files/app/nitrokey-app_0.5.1_Debian-8-Jessie_amd64.deb`.
+Qt version installed:
+```
+$ apt-cache show qt5-default 
+Package: qt5-default
+Source: qtbase-opensource-src
+Version: 5.3.2+dfsg-4+deb8u1
+```
