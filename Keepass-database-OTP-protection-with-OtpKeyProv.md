@@ -1,4 +1,4 @@
-Tested under Ubuntu 16.10 and Nitrokey App v0.6.3. Here is the link to test video: https://vimeo.com/213067136 (I have made a mistake around time 4:22 - this will be described later below).
+Tested under Ubuntu 16.10, Nitrokey App v0.6.3 and Nitrokey Storage v0.45. Here is the link to test video: https://vimeo.com/213067136 (I have made a mistake around time 4:22 - this will be described later below).
 
 ### Keepass installation
 
