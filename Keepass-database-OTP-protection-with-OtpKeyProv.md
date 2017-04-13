@@ -1,5 +1,6 @@
-### Keepass installation
+Tested under Ubuntu 16.10 and Nitrokey App v0.6.3. Here is the link to test video: https://vimeo.com/213067136 (I have made a mistake around time 4:22 - this will be described later below).
 
+### Keepass installation
 
 1. Install Keepass 2.3.5. Since in main repository there is 2.3.4, you have to use some other source like this private PPA (please run these commands in terminal):
 
