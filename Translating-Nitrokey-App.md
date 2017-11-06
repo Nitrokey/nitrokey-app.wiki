@@ -62,7 +62,7 @@ It is possible to download the Qt binaries directly from vendor's site. Please d
 
 # Translation process
 With Linguist application:
-1. Open translation file (`*.ts`) in Nitrokey App direcitory for given language - eg. `i18n/nitrokey_en.ts`
+1. Open translation file (`*.ts`) in Nitrokey App directory for given language - eg. `i18n/nitrokey_en.ts` ([here](https://github.com/Nitrokey/nitrokey-app/tree/master/i18n))
 2. Translate the strings and mark them as finished
 3. Save and send the changed `*.ts` files in compressed archive to `support AT nitrokey DOT com` or make a pull request to Github.
 
