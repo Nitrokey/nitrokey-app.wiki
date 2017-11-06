@@ -1,10 +1,37 @@
-# Translating Application
+# Translating Nitrokey App
+
+# Installing Linguist
+
+## Ubuntu 17.04
+### With Apt
+1. Install Linguist tool with its dependencies (with Qt Framework; will download about 300 MB)
+```
+sudo apt install qttools5-dev-tools
+qttools5-dev-tools: /usr/lib/x86_64-linux-gnu/qt5/bin/linguist
+```
+2. Run the Linguist tool from Applications menu. If it is not available there here is a path to binary from Ubuntu 17.04 - please paste it into the terminal:
+```
+./usr/lib/x86_64-linux-gnu/qt5/bin/linguist
+```
+In case the path would be changed by the Ubuntu maintainers please use the following commands to find current package and path:
+```
+sudo apt install apt-file
+apt-file find bin/linguist
+```
+which should result in:
+```
+$ apt-file find bin/linguist
+qt4-dev-tools: /usr/bin/linguist-qt4
+qt4-dev-tools: /usr/lib/x86_64-linux-gnu/qt4/bin/linguist
+qtchooser: /usr/bin/linguist
+qttools5-dev-tools: /usr/lib/x86_64-linux-gnu/qt5/bin/linguist
+```
 
 ## MacOS
 ### With [Brew.sh](https://brew.sh/)
 1. Download and extract Nitrokey App: [link](https://github.com/Nitrokey/nitrokey-app/archive/master.zip)
 1. Open terminal
-2. Paste this into the terminal (see main page for detailed instructions): 
+2. Paste this into the terminal (see [brew's main page](https://brew.sh/) for detailed instructions): 
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
@@ -21,10 +48,10 @@ Summary
 ```
 /usr/local/Cellar/qt/5.9.2/libexec/Linguist.app/Contents/MacOS/Linguist
 ```
-## Translation
+## Translation process
 With Linguist application:
 1. Open translation file (`*.ts`) in Nitrokey App direcitory for given language - eg. `i18n/nitrokey_en.ts`
 2. Translate the strings and mark them as finished
-3. Send the changed `*.ts` files in compressed archive to `support@nitrokey.com` or make a pull request to Github.
+3. Save and send the changed `*.ts` files in compressed archive to `support@nitrokey.com` or make a pull request to Github.
 
-Detailed manual for Linguist (and the translation process as a whole) is available at Qt Framework's [site](http://doc.qt.io/qt-5/qtlinguist-index.html).
+Detailed manual for Linguist (and the translation process as a whole) is available at [Qt Framework's site](http://doc.qt.io/qt-5/qtlinguist-index.html).
