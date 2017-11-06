@@ -1,5 +1,3 @@
-# Translating Nitrokey App
-
 # Installing Linguist
 
 ## Ubuntu 17.04
