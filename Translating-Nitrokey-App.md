@@ -57,7 +57,7 @@ Summary
 brew uninstall qt
 ```
 
-## Other / General
+## Other OS / General instructions
 It is possible to download the Qt binaries directly from vendor's site. Please download and run Qt's Online installers from [Download site](https://www1.qt.io/download-open-source/#section-2) (might require to register a free account on Qt's site). In the installer please choose only latest Qt version. If possible please choose only Tools section to avoid downloading too much data.
 
 # Translation process
