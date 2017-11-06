@@ -1,8 +1,8 @@
 # Translating Application
 
 ## MacOS
-With [Brew.sh](https://brew.sh/):
-5. Download and extract Nitrokey App: [link](https://github.com/Nitrokey/nitrokey-app/archive/master.zip)
+### With [Brew.sh](https://brew.sh/)
+1. Download and extract Nitrokey App: [link](https://github.com/Nitrokey/nitrokey-app/archive/master.zip)
 1. Open terminal
 2. Paste this into the terminal (see main page for detailed instructions): 
 ```
@@ -12,8 +12,17 @@ With [Brew.sh](https://brew.sh/):
 ```
 brew install qt
 ```
-4. Run Linguist - a translation support tool for Qt:
+Make a note of the downloaded version, e.g. here it is 5.9.2:
+```
+Summary
+/usr/local/Cellar/qt/5.9.2: 9,021 files, 279.6MB
+```
+4. Run Linguist - a translation support tool for Qt from the directory mentioned earlier (note the path may be different due to other version number of Qt framework):
 ```
 /usr/local/Cellar/qt/5.9.2/libexec/Linguist.app/Contents/MacOS/Linguist
 ```
-6. Open translation file for given language - eg. `nitrokey_en.ts`
+## Translation
+With Linguist application:
+1. Open translation file (`*.ts`) in Nitrokey App direcitory for given language - eg. `i18n/nitrokey_en.ts`
+2. Translate the strings and mark them as finished
+3. Send the changed `*.ts` files in compressed archive to `support@nitrokey.com` or make a pull request to Github.
