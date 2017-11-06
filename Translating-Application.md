@@ -27,7 +27,13 @@ qtchooser: /usr/bin/linguist
 qttools5-dev-tools: /usr/lib/x86_64-linux-gnu/qt5/bin/linguist
 ```
 
-## MacOS
+3. When finished the translation process one can remove the program with:
+```
+sudo apt remove qttools5-dev-tools # to remove Linguist
+sudo apt autoremove # to remove unused dependencies from the OS
+```
+
+## MacOS Sierra 10.12.6
 ### With [Brew.sh](https://brew.sh/)
 1. Download and extract Nitrokey App: [link](https://github.com/Nitrokey/nitrokey-app/archive/master.zip)
 1. Open terminal
@@ -48,6 +54,11 @@ Summary
 ```
 /usr/local/Cellar/qt/5.9.2/libexec/Linguist.app/Contents/MacOS/Linguist
 ```
+5. When finished the translation process one can remove the program with:
+```
+brew uninstall qt
+```
+
 ## Translation process
 With Linguist application:
 1. Open translation file (`*.ts`) in Nitrokey App direcitory for given language - eg. `i18n/nitrokey_en.ts`
