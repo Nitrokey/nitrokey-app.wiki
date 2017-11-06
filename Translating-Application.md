@@ -26,3 +26,5 @@ With Linguist application:
 1. Open translation file (`*.ts`) in Nitrokey App direcitory for given language - eg. `i18n/nitrokey_en.ts`
 2. Translate the strings and mark them as finished
 3. Send the changed `*.ts` files in compressed archive to `support@nitrokey.com` or make a pull request to Github.
+
+Detailed manual for Linguist (and the translation process as a whole) is available at Qt Framework's [site](http://doc.qt.io/qt-5/qtlinguist-index.html).
